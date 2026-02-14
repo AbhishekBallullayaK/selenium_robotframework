@@ -1,0 +1,4 @@
+*** Test Cases ***    username            password
+Invalid Username      abhi                Learning@830$3mK2
+Invalid Password      rahulshettyacademy  1234455899
+Special character     abhi#*()            123#%90***
